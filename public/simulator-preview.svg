@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720" fill="none">
+  <rect width="1400" height="720" fill="#0f172a"/>
+  <rect x="40" y="40" width="1320" height="80" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="80" y="90" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14">Simulador RLC  Ecuaciones Diferenciales</text>
+  <rect x="40" y="140" width="400" height="200" rx="12" fill="#1e293b" stroke="#334155"/>
+  <rect x="60" y="170" width="120" height="12" rx="4" fill="#334155"/>
+  <rect x="60" y="200" width="360" height="8" rx="4" fill="#22d3ee" opacity="0.6"/>
+  <rect x="60" y="220" width="300" height="8" rx="4" fill="#334155"/>
+  <rect x="460" y="140" width="900" height="280" rx="12" fill="#1e293b" stroke="#334155"/>
+  <path d="M500 360 L1300 360" stroke="#334155" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M500 280 Q700 200 900 320 T1300 300" stroke="#22d3ee" stroke-width="2" fill="none"/>
+  <path d="M500 320 Q750 380 1000 300 T1300 340" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4" fill="none"/>
+  <rect x="40" y="440" width="650" height="240" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="60" y="480" fill="#64748b" font-family="system-ui,sans-serif" font-size="12">i(t) = i_h + i_p</text>
+  <rect x="710" y="440" width="650" height="240" rx="12" fill="#1e293b" stroke="#334155"/>
+  <circle cx="1035" cy="560" r="60" stroke="#3b82f6" stroke-width="2"/>
+  <line x1="1035" y1="560" x2="1095" y2="560" stroke="#3b82f6" stroke-width="2"/>
+  <line x1="1035" y1="560" x2="1005" y2="520" stroke="#22d3ee" stroke-width="2"/>
+</svg>
